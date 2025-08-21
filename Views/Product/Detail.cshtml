@@ -1,0 +1,7 @@
+@model Product
+
+<h1>@Model.Name</h1>
+<p>@Model.Description</p>
+<p>Price: @Model.Price.ToString("C", new System.Globalization.CultureInfo("en-IN"))</p>
+<!-- Format price as Indian Rupees (₹) using en-IN culture in the above line -->
+<p>Published on: @Model.CreatedAt.ToString("MMMM dd, yyyy")</p>
